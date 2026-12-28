@@ -112,6 +112,8 @@
 .agenda-filters-section { padding-top: 40px; padding-bottom: 20px; }
 .belangrijke-data-section { padding-top: 20px; padding-bottom: 40px; }
 .subtitle-text { margin-top: 8px; font-size: 15px; color: #4B4B41; }
+.chiro-uren { margin-top: 8px; font-size: 17px; font-weight: 700; }
+.chiro-uren i { color: var(--red); margin-right: 6px; }
 .highlight-text { margin-top: 4px; font-size: 14px; font-weight: 600; color: var(--red); }
 .data-title { margin-bottom: 12px; }
 .data-icon { color: var(--red); margin-right: 8px; }
