@@ -53,16 +53,11 @@
   padding: 24px;
 }
 
-/* Op tablets en grotere schermen zetten we de foto en tekst naast elkaar */
-@media (min-width: 768px) {
-  .detailed-card {
-    flex-direction: row;
-    align-items: stretch;
-  }
-}
-
 .leider-img {
-  flex: 0 0 220px; /* Vaste breedte voor de profielfoto */
+  flex: none;
+  width: 100%;
+  max-width: 280px; /* Op gsm */
+  aspect-ratio: 3 / 4; /* Zelfde verhouding als de portretfoto's */
   border-radius: 8px;
   overflow: hidden;
   border: 2px solid var(--ink);
@@ -77,7 +72,18 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  aspect-ratio: 1 / 1; /* Houdt de afbeeldingen mooi vierkant */
+}
+
+/* Op tablets en grotere schermen zetten we de foto en tekst naast elkaar */
+@media (min-width: 768px) {
+  .detailed-card {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .leider-img {
+    width: 220px; /* Vaste breedte voor de profielfoto */
+  }
 }
 
 .leider-info {
